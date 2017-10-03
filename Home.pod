@@ -1,2 +1,9 @@
 
-This should be the Wiki home page, but I do not want it.
+=head1 NAME
+
+Hello World
+
+=head1 DESCRIPTION
+
+This should be the Wiki home page, but I do like its name.
+
